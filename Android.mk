@@ -2,8 +2,8 @@ LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_PREBUILT_KERNEL),)
 CYPRESS-FMAC-UPSTREAM_PATH := kernel/nvidia/cypress-fmac-upstream
-LINEAGE_TOOLS_PATH := $(abspath prebuilts/tools-lineage/$(HOST_PREBUILT_TAG))
-PERL5LIB := $(abspath prebuilts/tools-lineage/common/perl-base)
+LINEAGE_TOOLS_PATH := $(abspath prebuilts/tools-aicp/$(HOST_PREBUILT_TAG))
+PERL5LIB := $(abspath prebuilts/tools-aicp/common/perl-base)
 
 include $(CLEAR_VARS)
 
